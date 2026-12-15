@@ -9,7 +9,7 @@ This tool is implemented in both node.js and python. Implementation details for 
 
 To run the tool, take the following steps
 1. Create an empty folder `logs` in root
-2. Run npm install to install packages **(JavaScript implementatino only)**
+2. Run npm install to install packages **(JavaScript implementation only; requires Node.js 18 or later)**
 3. Install the dotenv package using `pip install python-dotenv` **(Python implementation only)**
 4. In the root folder, create an `config.env` file with the following fields. These fields should be filled with the auth info provided by OS based on your organisation.
     * AUTH0_CLIENT_ID= // Client ID provided
