@@ -18,7 +18,9 @@
   },
   "homepage": "https://github.com/Oncoshot/Profiles-Import-Tool#readme",
   "dependencies": {
-    "env-cmd": "^10.1.0",
-    "request": "^2.88.2"
+    "env-cmd": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
